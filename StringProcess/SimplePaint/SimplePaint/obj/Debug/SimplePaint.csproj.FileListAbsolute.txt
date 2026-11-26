@@ -1,0 +1,36 @@
+D:\KiThuatLapTrinh\SimplePaint\SimplePaint\bin\Debug\SimplePaint.exe.config
+D:\KiThuatLapTrinh\SimplePaint\SimplePaint\bin\Debug\SimplePaint.exe
+D:\KiThuatLapTrinh\SimplePaint\SimplePaint\bin\Debug\SimplePaint.pdb
+D:\KiThuatLapTrinh\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.AssemblyReference.cache
+D:\KiThuatLapTrinh\SimplePaint\SimplePaint\obj\Debug\SimplePaint.FrmDrawText.resources
+D:\KiThuatLapTrinh\SimplePaint\SimplePaint\obj\Debug\SimplePaint.FrmMain.resources
+D:\KiThuatLapTrinh\SimplePaint\SimplePaint\obj\Debug\SimplePaint.Properties.Resources.resources
+D:\KiThuatLapTrinh\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.GenerateResource.cache
+D:\KiThuatLapTrinh\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.CoreCompileInputs.cache
+D:\KiThuatLapTrinh\SimplePaint\SimplePaint\obj\Debug\SimplePaint.exe
+D:\KiThuatLapTrinh\SimplePaint\SimplePaint\obj\Debug\SimplePaint.pdb
+D:\KiThuatLapTrinh\SimplePaint\SimplePaint\obj\Debug\SimplePaint.exe.config
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\SimplePaint\SimplePaint\bin\Debug\SimplePaint.exe.config
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\SimplePaint\SimplePaint\bin\Debug\SimplePaint.exe
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\SimplePaint\SimplePaint\bin\Debug\SimplePaint.pdb
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.AssemblyReference.cache
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\SimplePaint\SimplePaint\obj\Debug\SimplePaint.exe.config
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\SimplePaint\SimplePaint\obj\Debug\SimplePaint.FrmDrawText.resources
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\SimplePaint\SimplePaint\obj\Debug\SimplePaint.FrmMain.resources
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\SimplePaint\SimplePaint\obj\Debug\SimplePaint.Properties.Resources.resources
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.GenerateResource.cache
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.CoreCompileInputs.cache
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\SimplePaint\SimplePaint\obj\Debug\SimplePaint.exe
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\SimplePaint\SimplePaint\obj\Debug\SimplePaint.pdb
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\SimplePaint\SimplePaint\bin\Debug\SimplePaint.exe.config
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\SimplePaint\SimplePaint\bin\Debug\SimplePaint.exe
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\SimplePaint\SimplePaint\bin\Debug\SimplePaint.pdb
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.AssemblyReference.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\SimplePaint\SimplePaint\obj\Debug\SimplePaint.exe.config
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\SimplePaint\SimplePaint\obj\Debug\SimplePaint.FrmDrawText.resources
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\SimplePaint\SimplePaint\obj\Debug\SimplePaint.FrmMain.resources
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\SimplePaint\SimplePaint\obj\Debug\SimplePaint.Properties.Resources.resources
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.GenerateResource.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.CoreCompileInputs.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\SimplePaint\SimplePaint\obj\Debug\SimplePaint.exe
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\SimplePaint\SimplePaint\obj\Debug\SimplePaint.pdb

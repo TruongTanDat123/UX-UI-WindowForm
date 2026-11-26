@@ -1,0 +1,16 @@
+C:\Users\admin\source\repos\2451052053_TruongTanDat\2451052053_TruongTanDat\bin\Debug\2451052053_TruongTanDat.exe.config
+C:\Users\admin\source\repos\2451052053_TruongTanDat\2451052053_TruongTanDat\bin\Debug\2451052053_TruongTanDat.exe
+C:\Users\admin\source\repos\2451052053_TruongTanDat\2451052053_TruongTanDat\bin\Debug\2451052053_TruongTanDat.pdb
+C:\Users\admin\source\repos\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\2451052053_TruongTanDat.csproj.AssemblyReference.cache
+C:\Users\admin\source\repos\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\_2451052053_TruongTanDat.Properties.Resources.resources
+C:\Users\admin\source\repos\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\2451052053_TruongTanDat.csproj.GenerateResource.cache
+C:\Users\admin\source\repos\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\2451052053_TruongTanDat.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\2451052053_TruongTanDat.exe
+C:\Users\admin\source\repos\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\2451052053_TruongTanDat.pdb
+C:\Users\admin\source\repos\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\2451052053_TruongTanDat.exe.config
+C:\Users\admin\source\repos\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\_2451052053_TruongTanDat.Form1.resources
+C:\Users\admin\source\repos\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\_2451052053_TruongTanDat.Form2.resources
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\2451052053_TruongTanDat.csproj.AssemblyReference.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\2451052053_TruongTanDat.exe.config
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\2451052053_TruongTanDat.exe
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\2451052053_TruongTanDat\2451052053_TruongTanDat\obj\Debug\2451052053_TruongTanDat.pdb

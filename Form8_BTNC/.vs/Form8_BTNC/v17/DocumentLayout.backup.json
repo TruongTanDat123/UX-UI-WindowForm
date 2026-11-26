@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Nam2_Hocki2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AAD4C81-4CB7-4F64-9EC4-485D09A5ED26}|Form8_BTNC\\Form8_BTNC.csproj|D:\\Nam2_Hocki2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\form8_btnc\\piechartcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AAD4C81-4CB7-4F64-9EC4-485D09A5ED26}|Form8_BTNC\\Form8_BTNC.csproj|solutionrelative:form8_btnc\\piechartcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AAD4C81-4CB7-4F64-9EC4-485D09A5ED26}|Form8_BTNC\\Form8_BTNC.csproj|d:\\nam2_hocki2_daihoc\\laptrinhgiaodien\\form8_btnc\\form8_btnc\\stockitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AAD4C81-4CB7-4F64-9EC4-485D09A5ED26}|Form8_BTNC\\Form8_BTNC.csproj|solutionrelative:form8_btnc\\stockitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AAD4C81-4CB7-4F64-9EC4-485D09A5ED26}|Form8_BTNC\\Form8_BTNC.csproj|D:\\Nam2_Hocki2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\form8_btnc\\piechartcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AAD4C81-4CB7-4F64-9EC4-485D09A5ED26}|Form8_BTNC\\Form8_BTNC.csproj|solutionrelative:form8_btnc\\piechartcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AAD4C81-4CB7-4F64-9EC4-485D09A5ED26}|Form8_BTNC\\Form8_BTNC.csproj|D:\\Nam2_Hocki2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\form8_btnc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8AAD4C81-4CB7-4F64-9EC4-485D09A5ED26}|Form8_BTNC\\Form8_BTNC.csproj|solutionrelative:form8_btnc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PieChartControl.cs",
+              "DocumentMoniker": "D:\\Nam2_Hocki2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\Form8_BTNC\\PieChartControl.cs",
+              "RelativeDocumentMoniker": "Form8_BTNC\\PieChartControl.cs",
+              "ToolTip": "D:\\Nam2_Hocki2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\Form8_BTNC\\PieChartControl.cs",
+              "RelativeToolTip": "Form8_BTNC\\PieChartControl.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:00:03.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PieChartControl.cs [Design]",
+              "DocumentMoniker": "D:\\Nam2_Hocki2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\Form8_BTNC\\PieChartControl.cs",
+              "RelativeDocumentMoniker": "Form8_BTNC\\PieChartControl.cs",
+              "ToolTip": "D:\\Nam2_Hocki2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\Form8_BTNC\\PieChartControl.cs [Design]",
+              "RelativeToolTip": "Form8_BTNC\\PieChartControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:59:15.04Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StockItem.cs",
+              "DocumentMoniker": "D:\\Nam2_Hocki2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\Form8_BTNC\\StockItem.cs",
+              "RelativeDocumentMoniker": "Form8_BTNC\\StockItem.cs",
+              "ToolTip": "D:\\Nam2_Hocki2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\Form8_BTNC\\StockItem.cs",
+              "RelativeToolTip": "Form8_BTNC\\StockItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:58:19.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Nam2_Hocki2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\Form8_BTNC\\Form1.cs",
+              "RelativeDocumentMoniker": "Form8_BTNC\\Form1.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\Form8_BTNC\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\Form8_BTNC\\Form8_BTNC\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T23:58:01.386Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D301889-8ACD-453D-B104-30671818C986}|Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1.csproj|d:\\hocki2_nam2_daihoc\\laptrinhgiaodien\\ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D301889-8ACD-453D-B104-30671818C986}|Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1.csproj|solutionrelative:ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D301889-8ACD-453D-B104-30671818C986}|Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1.csproj|D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7D301889-8ACD-453D-B104-30671818C986}|Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1.csproj|solutionrelative:ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Form1.cs",
+              "RelativeDocumentMoniker": "Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Form1.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Form1.cs",
+              "RelativeToolTip": "Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Form1.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T07:24:24.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Form1.cs",
+              "RelativeDocumentMoniker": "Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Form1.cs",
+              "ToolTip": "C:\\Users\\DAT\\source\\repos\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Ch\u01B0\u01A1ng tr\u00ECnh quay s\u1ED1\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T07:24:17.294Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

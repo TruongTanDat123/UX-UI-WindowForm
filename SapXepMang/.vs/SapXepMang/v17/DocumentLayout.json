@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SapXepMang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3987224D-CA5C-4541-BCD9-25D54546C0DE}|SapXepMang\\SapXepMang.csproj|d:\\hocki2_nam2_daihoc\\laptrinhgiaodien\\sapxepmang\\sapxepmang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3987224D-CA5C-4541-BCD9-25D54546C0DE}|SapXepMang\\SapXepMang.csproj|solutionrelative:sapxepmang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3987224D-CA5C-4541-BCD9-25D54546C0DE}|SapXepMang\\SapXepMang.csproj|D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SapXepMang\\sapxepmang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3987224D-CA5C-4541-BCD9-25D54546C0DE}|SapXepMang\\SapXepMang.csproj|solutionrelative:sapxepmang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SapXepMang\\SapXepMang\\Form1.cs",
+              "RelativeDocumentMoniker": "SapXepMang\\Form1.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SapXepMang\\SapXepMang\\Form1.cs",
+              "RelativeToolTip": "SapXepMang\\Form1.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAIwH0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T15:56:17.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SapXepMang\\SapXepMang\\Form1.cs",
+              "RelativeDocumentMoniker": "SapXepMang\\Form1.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SapXepMang\\SapXepMang\\Form1.cs [Design]",
+              "RelativeToolTip": "SapXepMang\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T15:50:16.207Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

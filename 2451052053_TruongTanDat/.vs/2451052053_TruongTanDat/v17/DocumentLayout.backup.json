@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\2451052053_TruongTanDat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E71276ED-82B7-410A-8E78-280F4E692205}|2451052053_TruongTanDat\\2451052053_TruongTanDat.csproj|D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\2451052053_TruongTanDat\\2451052053_truongtandat\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E71276ED-82B7-410A-8E78-280F4E692205}|2451052053_TruongTanDat\\2451052053_TruongTanDat.csproj|solutionrelative:2451052053_truongtandat\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E71276ED-82B7-410A-8E78-280F4E692205}|2451052053_TruongTanDat\\2451052053_TruongTanDat.csproj|d:\\hocki2_nam2_daihoc\\laptrinhgiaodien\\2451052053_truongtandat\\2451052053_truongtandat\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E71276ED-82B7-410A-8E78-280F4E692205}|2451052053_TruongTanDat\\2451052053_TruongTanDat.csproj|solutionrelative:2451052053_truongtandat\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\2451052053_TruongTanDat\\2451052053_TruongTanDat\\Form2.cs",
+              "RelativeDocumentMoniker": "2451052053_TruongTanDat\\Form2.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\2451052053_TruongTanDat\\2451052053_TruongTanDat\\Form2.cs*",
+              "RelativeToolTip": "2451052053_TruongTanDat\\Form2.cs*",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAwwJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T03:35:40.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\2451052053_TruongTanDat\\2451052053_TruongTanDat\\Form2.cs",
+              "RelativeDocumentMoniker": "2451052053_TruongTanDat\\Form2.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\2451052053_TruongTanDat\\2451052053_TruongTanDat\\Form2.cs [Design]*",
+              "RelativeToolTip": "2451052053_TruongTanDat\\Form2.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T03:17:21.985Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

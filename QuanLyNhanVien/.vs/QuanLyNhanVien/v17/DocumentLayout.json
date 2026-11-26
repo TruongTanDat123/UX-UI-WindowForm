@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\QuanLyNhanVien\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8B5F72-0D12-44EE-971E-830481881A1B}|QuanLyNhanVien\\QuanLyNhanVien.csproj|d:\\hocki2_nam2_daihoc\\laptrinhgiaodien\\quanlynhanvien\\quanlynhanvien\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E8B5F72-0D12-44EE-971E-830481881A1B}|QuanLyNhanVien\\QuanLyNhanVien.csproj|solutionrelative:quanlynhanvien\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8B5F72-0D12-44EE-971E-830481881A1B}|QuanLyNhanVien\\QuanLyNhanVien.csproj|D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\QuanLyNhanVien\\quanlynhanvien\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E8B5F72-0D12-44EE-971E-830481881A1B}|QuanLyNhanVien\\QuanLyNhanVien.csproj|solutionrelative:quanlynhanvien\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8B5F72-0D12-44EE-971E-830481881A1B}|QuanLyNhanVien\\QuanLyNhanVien.csproj|D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\QuanLyNhanVien\\quanlynhanvien\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4E8B5F72-0D12-44EE-971E-830481881A1B}|QuanLyNhanVien\\QuanLyNhanVien.csproj|solutionrelative:quanlynhanvien\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8B5F72-0D12-44EE-971E-830481881A1B}|QuanLyNhanVien\\QuanLyNhanVien.csproj|D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\QuanLyNhanVien\\quanlynhanvien\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4E8B5F72-0D12-44EE-971E-830481881A1B}|QuanLyNhanVien\\QuanLyNhanVien.csproj|solutionrelative:quanlynhanvien\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\QuanLyNhanVien\\QuanLyNhanVien\\FrmMain.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanVien\\FrmMain.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\QuanLyNhanVien\\QuanLyNhanVien\\FrmMain.cs [Design]",
+              "RelativeToolTip": "QuanLyNhanVien\\FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T13:02:43.175Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmMain.cs",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\QuanLyNhanVien\\QuanLyNhanVien\\FrmMain.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanVien\\FrmMain.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\QuanLyNhanVien\\QuanLyNhanVien\\FrmMain.cs",
+              "RelativeToolTip": "QuanLyNhanVien\\FrmMain.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwFEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T13:03:48.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmDangNhap.cs",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\QuanLyNhanVien\\QuanLyNhanVien\\FrmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanVien\\FrmDangNhap.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\QuanLyNhanVien\\QuanLyNhanVien\\FrmDangNhap.cs",
+              "RelativeToolTip": "QuanLyNhanVien\\FrmDangNhap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T16:38:15.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmDangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\QuanLyNhanVien\\QuanLyNhanVien\\FrmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanVien\\FrmDangNhap.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\QuanLyNhanVien\\QuanLyNhanVien\\FrmDangNhap.cs [Design]",
+              "RelativeToolTip": "QuanLyNhanVien\\FrmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T15:39:45.848Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

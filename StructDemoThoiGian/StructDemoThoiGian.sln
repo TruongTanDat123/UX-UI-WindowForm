@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StructDemoThoiGian", "StructDemoThoiGian\StructDemoThoiGian.csproj", "{F2B50689-2628-4B20-B884-0B617B327005}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F2B50689-2628-4B20-B884-0B617B327005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2B50689-2628-4B20-B884-0B617B327005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2B50689-2628-4B20-B884-0B617B327005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2B50689-2628-4B20-B884-0B617B327005}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {72A0636A-D421-4EF1-99E6-8DE318C7181E}
+	EndGlobalSection
+EndGlobal

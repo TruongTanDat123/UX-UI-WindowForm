@@ -1,0 +1,11 @@
+C:\Users\DAT\source\repos\Chương trình quay số\Chương trình quay số\bin\Debug\Chương trình quay số.exe.config
+C:\Users\DAT\source\repos\Chương trình quay số\Chương trình quay số\bin\Debug\Chương trình quay số.exe
+C:\Users\DAT\source\repos\Chương trình quay số\Chương trình quay số\bin\Debug\Chương trình quay số.pdb
+C:\Users\DAT\source\repos\Chương trình quay số\Chương trình quay số\obj\Debug\Chương trình quay số.csproj.AssemblyReference.cache
+C:\Users\DAT\source\repos\Chương trình quay số\Chương trình quay số\obj\Debug\Chương_trình_quay_số.Form1.resources
+C:\Users\DAT\source\repos\Chương trình quay số\Chương trình quay số\obj\Debug\Chương_trình_quay_số.Properties.Resources.resources
+C:\Users\DAT\source\repos\Chương trình quay số\Chương trình quay số\obj\Debug\Chương trình quay số.csproj.GenerateResource.cache
+C:\Users\DAT\source\repos\Chương trình quay số\Chương trình quay số\obj\Debug\Chương trình quay số.csproj.CoreCompileInputs.cache
+C:\Users\DAT\source\repos\Chương trình quay số\Chương trình quay số\obj\Debug\Chương trình quay số.exe
+C:\Users\DAT\source\repos\Chương trình quay số\Chương trình quay số\obj\Debug\Chương trình quay số.pdb
+C:\Users\DAT\source\repos\Chương trình quay số\Chương trình quay số\obj\Debug\Chương trình quay số.exe.config

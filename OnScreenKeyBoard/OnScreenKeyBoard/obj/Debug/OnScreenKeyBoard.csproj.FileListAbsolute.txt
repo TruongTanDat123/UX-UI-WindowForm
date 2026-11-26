@@ -1,0 +1,11 @@
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\OnScreenKeyBoard\OnScreenKeyBoard\bin\Debug\OnScreenKeyBoard.exe.config
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\OnScreenKeyBoard\OnScreenKeyBoard\bin\Debug\OnScreenKeyBoard.exe
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\OnScreenKeyBoard\OnScreenKeyBoard\bin\Debug\OnScreenKeyBoard.pdb
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\OnScreenKeyBoard\OnScreenKeyBoard\obj\Debug\OnScreenKeyBoard.csproj.AssemblyReference.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\OnScreenKeyBoard\OnScreenKeyBoard\obj\Debug\OnScreenKeyBoard.Form1.resources
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\OnScreenKeyBoard\OnScreenKeyBoard\obj\Debug\OnScreenKeyBoard.Properties.Resources.resources
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\OnScreenKeyBoard\OnScreenKeyBoard\obj\Debug\OnScreenKeyBoard.csproj.GenerateResource.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\OnScreenKeyBoard\OnScreenKeyBoard\obj\Debug\OnScreenKeyBoard.csproj.CoreCompileInputs.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\OnScreenKeyBoard\OnScreenKeyBoard\obj\Debug\OnScreenKeyBoard.exe
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\OnScreenKeyBoard\OnScreenKeyBoard\obj\Debug\OnScreenKeyBoard.pdb
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\OnScreenKeyBoard\OnScreenKeyBoard\obj\Debug\OnScreenKeyBoard.exe.config

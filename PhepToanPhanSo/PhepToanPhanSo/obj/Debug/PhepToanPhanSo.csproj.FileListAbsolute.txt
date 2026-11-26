@@ -1,0 +1,21 @@
+C:\Users\DAT\source\repos\PhepToanPhanSo\PhepToanPhanSo\bin\Debug\PhepToanPhanSo.exe.config
+C:\Users\DAT\source\repos\PhepToanPhanSo\PhepToanPhanSo\bin\Debug\PhepToanPhanSo.exe
+C:\Users\DAT\source\repos\PhepToanPhanSo\PhepToanPhanSo\bin\Debug\PhepToanPhanSo.pdb
+C:\Users\DAT\source\repos\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.csproj.AssemblyReference.cache
+C:\Users\DAT\source\repos\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.Form1.resources
+C:\Users\DAT\source\repos\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.Properties.Resources.resources
+C:\Users\DAT\source\repos\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.csproj.GenerateResource.cache
+C:\Users\DAT\source\repos\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.csproj.CoreCompileInputs.cache
+C:\Users\DAT\source\repos\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.exe
+C:\Users\DAT\source\repos\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.pdb
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.csproj.AssemblyReference.cache
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.exe.config
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.Form1.resources
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.Properties.Resources.resources
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.csproj.GenerateResource.cache
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.csproj.CoreCompileInputs.cache
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.exe
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\PhepToanPhanSo\PhepToanPhanSo\obj\Debug\PhepToanPhanSo.pdb
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\PhepToanPhanSo\PhepToanPhanSo\bin\Debug\PhepToanPhanSo.exe.config
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\PhepToanPhanSo\PhepToanPhanSo\bin\Debug\PhepToanPhanSo.exe
+D:\Hocki2_Nam2_daihoc\Lập trình giao diện\PhepToanPhanSo\PhepToanPhanSo\bin\Debug\PhepToanPhanSo.pdb

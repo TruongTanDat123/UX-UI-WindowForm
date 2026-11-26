@@ -1,0 +1,11 @@
+C:\Users\DAT\source\repos\ThoiGian\ThoiGian\bin\Debug\ThoiGian.exe.config
+C:\Users\DAT\source\repos\ThoiGian\ThoiGian\bin\Debug\ThoiGian.exe
+C:\Users\DAT\source\repos\ThoiGian\ThoiGian\bin\Debug\ThoiGian.pdb
+C:\Users\DAT\source\repos\ThoiGian\ThoiGian\obj\Debug\ThoiGian.csproj.AssemblyReference.cache
+C:\Users\DAT\source\repos\ThoiGian\ThoiGian\obj\Debug\ThoiGian.Properties.Resources.resources
+C:\Users\DAT\source\repos\ThoiGian\ThoiGian\obj\Debug\ThoiGian.csproj.GenerateResource.cache
+C:\Users\DAT\source\repos\ThoiGian\ThoiGian\obj\Debug\ThoiGian.csproj.CoreCompileInputs.cache
+C:\Users\DAT\source\repos\ThoiGian\ThoiGian\obj\Debug\ThoiGian.exe
+C:\Users\DAT\source\repos\ThoiGian\ThoiGian\obj\Debug\ThoiGian.pdb
+C:\Users\DAT\source\repos\ThoiGian\ThoiGian\obj\Debug\ThoiGian.exe.config
+C:\Users\DAT\source\repos\ThoiGian\ThoiGian\obj\Debug\ThoiGian.Form1.resources

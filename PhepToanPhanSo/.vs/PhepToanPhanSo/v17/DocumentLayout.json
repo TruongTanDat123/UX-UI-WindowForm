@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhepToanPhanSo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F4EE5FE-905E-4DF7-BD0D-1ED5052C7F58}|PhepToanPhanSo\\PhepToanPhanSo.csproj|d:\\hocki2_nam2_daihoc\\laptrinhgiaodien\\pheptoanphanso\\pheptoanphanso\\diem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F4EE5FE-905E-4DF7-BD0D-1ED5052C7F58}|PhepToanPhanSo\\PhepToanPhanSo.csproj|solutionrelative:pheptoanphanso\\diem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F4EE5FE-905E-4DF7-BD0D-1ED5052C7F58}|PhepToanPhanSo\\PhepToanPhanSo.csproj|d:\\hocki2_nam2_daihoc\\laptrinhgiaodien\\pheptoanphanso\\pheptoanphanso\\quanlytamgiac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F4EE5FE-905E-4DF7-BD0D-1ED5052C7F58}|PhepToanPhanSo\\PhepToanPhanSo.csproj|solutionrelative:pheptoanphanso\\quanlytamgiac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F4EE5FE-905E-4DF7-BD0D-1ED5052C7F58}|PhepToanPhanSo\\PhepToanPhanSo.csproj|d:\\hocki2_nam2_daihoc\\laptrinhgiaodien\\pheptoanphanso\\pheptoanphanso\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F4EE5FE-905E-4DF7-BD0D-1ED5052C7F58}|PhepToanPhanSo\\PhepToanPhanSo.csproj|solutionrelative:pheptoanphanso\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F4EE5FE-905E-4DF7-BD0D-1ED5052C7F58}|PhepToanPhanSo\\PhepToanPhanSo.csproj|D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhepToanPhanSo\\pheptoanphanso\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F4EE5FE-905E-4DF7-BD0D-1ED5052C7F58}|PhepToanPhanSo\\PhepToanPhanSo.csproj|solutionrelative:pheptoanphanso\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F4EE5FE-905E-4DF7-BD0D-1ED5052C7F58}|PhepToanPhanSo\\PhepToanPhanSo.csproj|D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhepToanPhanSo\\pheptoanphanso\\phanso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F4EE5FE-905E-4DF7-BD0D-1ED5052C7F58}|PhepToanPhanSo\\PhepToanPhanSo.csproj|solutionrelative:pheptoanphanso\\phanso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Diem.cs",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhepToanPhanSo\\PhepToanPhanSo\\Diem.cs",
+              "RelativeDocumentMoniker": "PhepToanPhanSo\\Diem.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhepToanPhanSo\\PhepToanPhanSo\\Diem.cs",
+              "RelativeToolTip": "PhepToanPhanSo\\Diem.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAuwD8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:34:10.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuanLyTamGiac.cs",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhepToanPhanSo\\PhepToanPhanSo\\QuanLyTamGiac.cs",
+              "RelativeDocumentMoniker": "PhepToanPhanSo\\QuanLyTamGiac.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhepToanPhanSo\\PhepToanPhanSo\\QuanLyTamGiac.cs",
+              "RelativeToolTip": "PhepToanPhanSo\\QuanLyTamGiac.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAuwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T15:33:40.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PhanSo.cs",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhepToanPhanSo\\PhepToanPhanSo\\PhanSo.cs",
+              "RelativeDocumentMoniker": "PhepToanPhanSo\\PhanSo.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhepToanPhanSo\\PhepToanPhanSo\\PhanSo.cs",
+              "RelativeToolTip": "PhepToanPhanSo\\PhanSo.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswDUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T14:14:00.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhepToanPhanSo\\PhepToanPhanSo\\Form1.cs",
+              "RelativeDocumentMoniker": "PhepToanPhanSo\\Form1.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhepToanPhanSo\\PhepToanPhanSo\\Form1.cs",
+              "RelativeToolTip": "PhepToanPhanSo\\Form1.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwEUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T09:53:12.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhepToanPhanSo\\PhepToanPhanSo\\Form1.cs",
+              "RelativeDocumentMoniker": "PhepToanPhanSo\\Form1.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\L\u1EADp tr\u00ECnh giao di\u1EC7n\\PhepToanPhanSo\\PhepToanPhanSo\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\L\u1EADp tr\u00ECnh giao di\u1EC7n\\PhepToanPhanSo\\PhepToanPhanSo\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T09:45:53.325Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\NodePad\NodePad\bin\Debug\NodePad.exe.config
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\NodePad\NodePad\bin\Debug\NodePad.exe
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\NodePad\NodePad\bin\Debug\NodePad.pdb
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\NodePad\NodePad\obj\Debug\NodePad.csproj.AssemblyReference.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\NodePad\NodePad\obj\Debug\NodePad.MainForm.resources
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\NodePad\NodePad\obj\Debug\NodePad.Properties.Resources.resources
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\NodePad\NodePad\obj\Debug\NodePad.csproj.GenerateResource.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\NodePad\NodePad\obj\Debug\NodePad.csproj.CoreCompileInputs.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\NodePad\NodePad\obj\Debug\NodePad.exe
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\NodePad\NodePad\obj\Debug\NodePad.pdb
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\NodePad\NodePad\obj\Debug\NodePad.exe.config

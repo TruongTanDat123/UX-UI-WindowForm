@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhotoAlbum\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{172B2B87-B251-44E2-9713-ADDDC41F3381}|PhotoAlbum\\PhotoAlbum.csproj|d:\\hocki2_nam2_daihoc\\laptrinhgiaodien\\photoalbum\\photoalbum\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{172B2B87-B251-44E2-9713-ADDDC41F3381}|PhotoAlbum\\PhotoAlbum.csproj|solutionrelative:photoalbum\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{172B2B87-B251-44E2-9713-ADDDC41F3381}|PhotoAlbum\\PhotoAlbum.csproj|D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhotoAlbum\\photoalbum\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{172B2B87-B251-44E2-9713-ADDDC41F3381}|PhotoAlbum\\PhotoAlbum.csproj|solutionrelative:photoalbum\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhotoAlbum\\PhotoAlbum\\Form1.cs",
+              "RelativeDocumentMoniker": "PhotoAlbum\\Form1.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhotoAlbum\\PhotoAlbum\\Form1.cs",
+              "RelativeToolTip": "PhotoAlbum\\Form1.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwGwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T08:16:14.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\PhotoAlbum\\PhotoAlbum\\Form1.cs",
+              "RelativeDocumentMoniker": "PhotoAlbum\\Form1.cs",
+              "ToolTip": "D:\\KiThuatLapTrinh\\PhotoAlbum\\PhotoAlbum\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\KiThuatLapTrinh\\PhotoAlbum\\PhotoAlbum\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T06:41:47.438Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

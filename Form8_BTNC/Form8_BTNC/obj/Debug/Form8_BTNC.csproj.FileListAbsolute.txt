@@ -1,0 +1,10 @@
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Form8_BTNC\Form8_BTNC\obj\Debug\Form8_BTNC.csproj.AssemblyReference.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Form8_BTNC\Form8_BTNC\obj\Debug\Form8_BTNC.PieChartControl.resources
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Form8_BTNC\Form8_BTNC\obj\Debug\Form8_BTNC.Properties.Resources.resources
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Form8_BTNC\Form8_BTNC\obj\Debug\Form8_BTNC.csproj.GenerateResource.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Form8_BTNC\Form8_BTNC\obj\Debug\Form8_BTNC.csproj.CoreCompileInputs.cache
+D:\Nam2_Hocki2_daihoc\LapTrinhGiaoDien\Form8_BTNC\Form8_BTNC\obj\Debug\Form8_BTNC.csproj.AssemblyReference.cache
+D:\Nam2_Hocki2_daihoc\LapTrinhGiaoDien\Form8_BTNC\Form8_BTNC\obj\Debug\Form8_BTNC.PieChartControl.resources
+D:\Nam2_Hocki2_daihoc\LapTrinhGiaoDien\Form8_BTNC\Form8_BTNC\obj\Debug\Form8_BTNC.Properties.Resources.resources
+D:\Nam2_Hocki2_daihoc\LapTrinhGiaoDien\Form8_BTNC\Form8_BTNC\obj\Debug\Form8_BTNC.csproj.GenerateResource.cache
+D:\Nam2_Hocki2_daihoc\LapTrinhGiaoDien\Form8_BTNC\Form8_BTNC\obj\Debug\Form8_BTNC.csproj.CoreCompileInputs.cache

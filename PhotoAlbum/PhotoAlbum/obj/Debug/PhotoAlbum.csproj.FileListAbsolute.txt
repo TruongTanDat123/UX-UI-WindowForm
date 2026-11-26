@@ -1,0 +1,11 @@
+D:\KiThuatLapTrinh\PhotoAlbum\PhotoAlbum\bin\Debug\PhotoAlbum.exe.config
+D:\KiThuatLapTrinh\PhotoAlbum\PhotoAlbum\bin\Debug\PhotoAlbum.exe
+D:\KiThuatLapTrinh\PhotoAlbum\PhotoAlbum\bin\Debug\PhotoAlbum.pdb
+D:\KiThuatLapTrinh\PhotoAlbum\PhotoAlbum\obj\Debug\PhotoAlbum.csproj.AssemblyReference.cache
+D:\KiThuatLapTrinh\PhotoAlbum\PhotoAlbum\obj\Debug\PhotoAlbum.Form1.resources
+D:\KiThuatLapTrinh\PhotoAlbum\PhotoAlbum\obj\Debug\PhotoAlbum.Properties.Resources.resources
+D:\KiThuatLapTrinh\PhotoAlbum\PhotoAlbum\obj\Debug\PhotoAlbum.csproj.GenerateResource.cache
+D:\KiThuatLapTrinh\PhotoAlbum\PhotoAlbum\obj\Debug\PhotoAlbum.csproj.CoreCompileInputs.cache
+D:\KiThuatLapTrinh\PhotoAlbum\PhotoAlbum\obj\Debug\PhotoAlbum.exe
+D:\KiThuatLapTrinh\PhotoAlbum\PhotoAlbum\obj\Debug\PhotoAlbum.pdb
+D:\KiThuatLapTrinh\PhotoAlbum\PhotoAlbum\obj\Debug\PhotoAlbum.exe.config

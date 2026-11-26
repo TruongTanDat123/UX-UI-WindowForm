@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SimplePaint\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{768C5830-5EA4-4A17-8245-1B69343C6793}|SimplePaint\\SimplePaint.csproj|D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SimplePaint\\simplepaint\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{768C5830-5EA4-4A17-8245-1B69343C6793}|SimplePaint\\SimplePaint.csproj|solutionrelative:simplepaint\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{768C5830-5EA4-4A17-8245-1B69343C6793}|SimplePaint\\SimplePaint.csproj|D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SimplePaint\\simplepaint\\frmdrawtext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{768C5830-5EA4-4A17-8245-1B69343C6793}|SimplePaint\\SimplePaint.csproj|solutionrelative:simplepaint\\frmdrawtext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{768C5830-5EA4-4A17-8245-1B69343C6793}|SimplePaint\\SimplePaint.csproj|d:\\hocki2_nam2_daihoc\\laptrinhgiaodien\\simplepaint\\simplepaint\\frmdrawtext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{768C5830-5EA4-4A17-8245-1B69343C6793}|SimplePaint\\SimplePaint.csproj|solutionrelative:simplepaint\\frmdrawtext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{768C5830-5EA4-4A17-8245-1B69343C6793}|SimplePaint\\SimplePaint.csproj|D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SimplePaint\\simplepaint\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{768C5830-5EA4-4A17-8245-1B69343C6793}|SimplePaint\\SimplePaint.csproj|solutionrelative:simplepaint\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmDrawText.cs",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SimplePaint\\SimplePaint\\FrmDrawText.cs",
+              "RelativeDocumentMoniker": "SimplePaint\\FrmDrawText.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SimplePaint\\SimplePaint\\FrmDrawText.cs",
+              "RelativeToolTip": "SimplePaint\\FrmDrawText.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T16:01:18.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmDrawText.cs [Design]",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SimplePaint\\SimplePaint\\FrmDrawText.cs",
+              "RelativeDocumentMoniker": "SimplePaint\\FrmDrawText.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SimplePaint\\SimplePaint\\FrmDrawText.cs [Design]",
+              "RelativeToolTip": "SimplePaint\\FrmDrawText.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T15:59:45.582Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmMain.cs",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SimplePaint\\SimplePaint\\FrmMain.cs",
+              "RelativeDocumentMoniker": "SimplePaint\\FrmMain.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SimplePaint\\SimplePaint\\FrmMain.cs",
+              "RelativeToolTip": "SimplePaint\\FrmMain.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIAzwBwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T15:58:25.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SimplePaint\\SimplePaint\\FrmMain.cs",
+              "RelativeDocumentMoniker": "SimplePaint\\FrmMain.cs",
+              "ToolTip": "D:\\Hocki2_Nam2_daihoc\\LapTrinhGiaoDien\\SimplePaint\\SimplePaint\\FrmMain.cs [Design]",
+              "RelativeToolTip": "SimplePaint\\FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T15:52:01.748Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BTTL_Chuong6_2451052053_TruongTanDat", "BTTL_Chuong6_2451052053_TruongTanDat\BTTL_Chuong6_2451052053_TruongTanDat.csproj", "{BA0ABDA5-F417-49E4-B1CF-3B3EA74FD15F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA0ABDA5-F417-49E4-B1CF-3B3EA74FD15F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA0ABDA5-F417-49E4-B1CF-3B3EA74FD15F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA0ABDA5-F417-49E4-B1CF-3B3EA74FD15F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA0ABDA5-F417-49E4-B1CF-3B3EA74FD15F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0F630B47-09C4-4C7B-B756-217E8C2846A9}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,11 @@
+C:\Users\DAT\source\repos\StructDemoThoiGian\StructDemoThoiGian\bin\Debug\StructDemoThoiGian.exe.config
+C:\Users\DAT\source\repos\StructDemoThoiGian\StructDemoThoiGian\bin\Debug\StructDemoThoiGian.exe
+C:\Users\DAT\source\repos\StructDemoThoiGian\StructDemoThoiGian\bin\Debug\StructDemoThoiGian.pdb
+C:\Users\DAT\source\repos\StructDemoThoiGian\StructDemoThoiGian\obj\Debug\StructDemoThoiGian.csproj.AssemblyReference.cache
+C:\Users\DAT\source\repos\StructDemoThoiGian\StructDemoThoiGian\obj\Debug\StructDemoThoiGian.Form1.resources
+C:\Users\DAT\source\repos\StructDemoThoiGian\StructDemoThoiGian\obj\Debug\StructDemoThoiGian.Properties.Resources.resources
+C:\Users\DAT\source\repos\StructDemoThoiGian\StructDemoThoiGian\obj\Debug\StructDemoThoiGian.csproj.GenerateResource.cache
+C:\Users\DAT\source\repos\StructDemoThoiGian\StructDemoThoiGian\obj\Debug\StructDemoThoiGian.csproj.CoreCompileInputs.cache
+C:\Users\DAT\source\repos\StructDemoThoiGian\StructDemoThoiGian\obj\Debug\StructDemoThoiGian.exe
+C:\Users\DAT\source\repos\StructDemoThoiGian\StructDemoThoiGian\obj\Debug\StructDemoThoiGian.pdb
+C:\Users\DAT\source\repos\StructDemoThoiGian\StructDemoThoiGian\obj\Debug\StructDemoThoiGian.exe.config

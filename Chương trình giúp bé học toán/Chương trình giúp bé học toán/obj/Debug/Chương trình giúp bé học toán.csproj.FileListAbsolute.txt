@@ -1,0 +1,22 @@
+C:\Users\DAT\source\repos\Chương trình giúp bé học toán\Chương trình giúp bé học toán\bin\Debug\Chương trình giúp bé học toán.exe.config
+C:\Users\DAT\source\repos\Chương trình giúp bé học toán\Chương trình giúp bé học toán\bin\Debug\Chương trình giúp bé học toán.exe
+C:\Users\DAT\source\repos\Chương trình giúp bé học toán\Chương trình giúp bé học toán\bin\Debug\Chương trình giúp bé học toán.pdb
+C:\Users\DAT\source\repos\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương trình giúp bé học toán.csproj.AssemblyReference.cache
+C:\Users\DAT\source\repos\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương_trình_giúp_bé_học_toán.Form1.resources
+C:\Users\DAT\source\repos\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương_trình_giúp_bé_học_toán.Properties.Resources.resources
+C:\Users\DAT\source\repos\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương trình giúp bé học toán.csproj.GenerateResource.cache
+C:\Users\DAT\source\repos\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương trình giúp bé học toán.csproj.CoreCompileInputs.cache
+C:\Users\DAT\source\repos\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương trình giúp bé học toán.exe
+C:\Users\DAT\source\repos\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương trình giúp bé học toán.pdb
+C:\Users\DAT\source\repos\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương trình giúp bé học toán.exe.config
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Chương trình giúp bé học toán\Chương trình giúp bé học toán\bin\Debug\Chương trình giúp bé học toán.exe.config
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Chương trình giúp bé học toán\Chương trình giúp bé học toán\bin\Debug\Chương trình giúp bé học toán.exe
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Chương trình giúp bé học toán\Chương trình giúp bé học toán\bin\Debug\Chương trình giúp bé học toán.pdb
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương trình giúp bé học toán.csproj.AssemblyReference.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương trình giúp bé học toán.exe.config
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương_trình_giúp_bé_học_toán.Form1.resources
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương_trình_giúp_bé_học_toán.Properties.Resources.resources
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương trình giúp bé học toán.csproj.GenerateResource.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương trình giúp bé học toán.csproj.CoreCompileInputs.cache
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương trình giúp bé học toán.exe
+D:\Hocki2_Nam2_daihoc\LapTrinhGiaoDien\Chương trình giúp bé học toán\Chương trình giúp bé học toán\obj\Debug\Chương trình giúp bé học toán.pdb
